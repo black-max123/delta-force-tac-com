@@ -28,23 +28,24 @@
 
 ## 4. Plugin bên thứ ba
 
-Các plugin được sử dụng cần được ghi rõ:
+Các plugin bên thứ ba được sử dụng trong quá trình xây dựng website:
 
-- Tên plugin:
-- Tác giả:
-- Website:
-- Giấy phép:
+- Tên plugin: [Điền tên plugin thực tế]
+- Tác giả: [Điền tên tác giả]
+- Website: [Điền đường dẫn]
+- Giấy phép: [Điền giấy phép]
+
+Nếu website không sử dụng plugin bên thứ ba, ghi:
+- Không sử dụng plugin bên thứ ba.
 
 ## 5. Hình ảnh và tài nguyên
 
-Ghi nguồn hình ảnh, biểu tượng và tài nguyên bên ngoài được sử dụng:
+- Ảnh giao diện website: Do nhóm tự thiết kế và thực hiện.
+- Logo, biểu tượng: [Ghi nguồn thực tế nếu lấy từ bên ngoài].
+- Hình ảnh minh họa: [Ghi nguồn thực tế nếu lấy từ bên ngoài].
+- Mã nguồn Theme và Plugin: Do nhóm phát triển với sự hỗ trợ của AI.
 
-- Tên tài nguyên:
-- Tác giả:
-- Đường dẫn nguồn:
-- Giấy phép sử dụng:
-
-Lưu ý: Hình ảnh tìm thấy trên Google không mặc nhiên được phép sử dụng.
+Lưu ý: Các tài nguyên bên ngoài được sử dụng theo giấy phép tương ứng.
 
 ## 6. Thương hiệu
 
