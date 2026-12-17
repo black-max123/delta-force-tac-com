@@ -53,15 +53,18 @@ Website sử dụng giao diện tùy chỉnh và các chức năng riêng nhằm
 
 ## 📱 6. Giao diện website
 
-Website được thiết kế theo phong cách Tactical Gaming.
+### Trang chủ
+![Trang chủ](assets/121.png)
 
-- Giao diện phù hợp với chủ đề Delta Force.
-- Menu điều hướng rõ ràng.
-- Bố cục tương thích với máy tính và điện thoại.
+### Danh sách dịch vụ
+![Dịch vụ](assets/122.png)
 
-<!-- Thêm ảnh chụp giao diện website vào thư mục assets/ rồi cập nhật đường dẫn bên dưới -->
+### Trang bản tin
+![Bản tin](assets/n123.png)
 
-![Giao diện website](assets/website-homepage.png)
+### Trang quản lý
+![Quản lý](assets/124.png)
+
 
 ## 🔐 7. Bảo mật
 
