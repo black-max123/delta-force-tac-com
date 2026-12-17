@@ -26,34 +26,44 @@
 | Delta Force Theme | Giao diện tùy chỉnh |
 | Delta Force Core | Xử lý chức năng riêng của website |
 
-## 4. Plugin bên thứ ba
+## 4. Danh sách Plugin bên thứ ba
 
-Các plugin bên thứ ba được sử dụng trong quá trình xây dựng website:
+Các plugin WordPress bên thứ ba đang được sử dụng trong dự án:
 
-- Tên plugin: [Điền tên plugin thực tế]
-- Tác giả: [Điền tên tác giả]
-- Website: [Điền đường dẫn]
-- Giấy phép: [Điền giấy phép]
+| Plugin | Tác giả | Phiên bản |
+|---|---|---|
+| Akismet Anti-spam | Automattic | 5.7.2 |
+| All In One WP Security (AIOS) | TeamUpdraft, DavidAnderson | 5.5.1 |
+| Burst Statistics | Burst Statistics | 3.7.7 |
+| Download Plugins and Themes from Dashboard | WPFactory | 2.1.1 |
+| Hello Dolly | Matt Mullenweg | 1.7.2 |
+| Internal Link Juicer | TeamUpdraft | 2.26.1 |
+| LiteSpeed Cache | LiteSpeed Technologies | 7.9.4 |
+| Rank Math SEO | Rank Math SEO | 1.0.283 |
+| UpdraftPlus | TeamUpdraft, DavidAnderson | 1.26.17 |
 
-Nếu website không sử dụng plugin bên thứ ba, ghi:
-- Không sử dụng plugin bên thứ ba.
+Nguồn và giấy phép:
+- Các plugin được sử dụng theo điều khoản và giấy phép do tác giả phát hành.
+- Thông tin giấy phép chi tiết được đối chiếu tại trang chính thức của từng plugin.
 
-## 5. Hình ảnh và tài nguyên
+## 5. Plugin do dự án phát triển
 
-- Ảnh giao diện website: Do nhóm tự thiết kế và thực hiện.
-- Logo, biểu tượng: [Ghi nguồn thực tế nếu lấy từ bên ngoài].
-- Hình ảnh minh họa: [Ghi nguồn thực tế nếu lấy từ bên ngoài].
-- Mã nguồn Theme và Plugin: Do nhóm phát triển với sự hỗ trợ của AI.
+| Plugin | Tác giả | Phiên bản |
+|---|---|---|
+| Delta Force Core | Delta Force TAC-COM | 3.1.3 |
+| Trợ lý AI Delta Force | Delta Force TAC-COM | 1.2.1 |
 
-Lưu ý: Các tài nguyên bên ngoài được sử dụng theo giấy phép tương ứng.
+Hai plugin trên được phát triển riêng cho dự án Delta Force TAC-COM với sự hỗ trợ của AI.
 
-## 6. Thương hiệu
+## 6. Hình ảnh và tài nguyên
 
-Delta Force là thương hiệu thuộc chủ sở hữu tương ứng.
+- Ảnh chụp giao diện website: Tài nguyên minh họa của dự án.
+- Theme Delta Force TAC-COM: Do dự án phát triển.
+- Plugin Delta Force Core: Do dự án phát triển.
+- Trợ lý AI Delta Force: Do dự án phát triển.
+- Tài nguyên bên ngoài: Ghi nguồn và tuân thủ giấy phép tương ứng.
 
-Delta Force TAC-COM là dự án độc lập, không phải website chính thức của nhà phát hành.
-
-Nguồn tham khảo: https://www.playdeltaforce.com/
+Ngày cập nhật: 18/12/2026.
 
 ## 7. Công cụ hỗ trợ
 
