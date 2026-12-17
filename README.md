@@ -90,17 +90,28 @@ Các bước cài đặt:
 4. Cấu hình cơ sở dữ liệu và các thiết lập cần thiết.
 5. Kiểm tra giao diện và chức năng website.
 
-## 📂 9. Cấu trúc repository
-
-```text
 delta-force-tac-com/
-├── README.md
-├── LICENSE
-├── CREDITS.md
+├── assets/
+│   ├── 121.jpg
+│   ├── 122.jpg
+│   ├── 123.jpg
+│   └── 124.jpg
+├── plugin/
+│   └── delta-force-core/
+│       ├── assets/
+│       ├── includes/
+│       └── delta-force-core.php
+├── theme/
+│   └── delta-force-theme/
+│       ├── css/
+│       ├── images/
+│       ├── js/
+│       ├── functions.php
+│       └── style.css
 ├── .gitignore
-└── assets/
-    └── website-homepage.png
-```
+├── CREDITS.md
+├── LICENSE
+└── README.md
 
 ## 👨‍💻 10. Thông tin thực hiện
 
