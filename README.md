@@ -1,95 +1,82 @@
-# 🎮 Delta Force TAC-COM
+# 🎮 DELTA FORCE TAC-COM
 
-**Website giới thiệu và quản lý dịch vụ hỗ trợ game Delta Force.**
+**Website dịch vụ hỗ trợ cộng đồng người chơi Delta Force**
 
-<p align="center">
-  <strong>Website:</strong> https://ngodinhvan.id.vn
-</p>
+Delta Force TAC-COM là website được xây dựng trên nền tảng WordPress, cung cấp các dịch vụ hỗ trợ người chơi Delta Force, quản lý dịch vụ và cập nhật thông tin trò chơi.
 
----
+## 📌 1. Thông tin dự án
 
-## 📌 1. Giới thiệu dự án
+- **Tên dự án:** Delta Force TAC-COM
+- **Website:** https://ngodinhvan.id.vn
+- **Nền tảng:** WordPress
+- **Ngôn ngữ:** PHP, HTML, CSS, JavaScript
+- **Cơ sở dữ liệu:** MySQL
+- **Người thực hiện:** Ngô Đình Văn
+- **Lớp:** 26CT112
+- **GitHub:** https://github.com/black-max123/delta-force-tac-com
 
-Delta Force TAC-COM là dự án website được xây dựng trên nền tảng WordPress, hướng đến việc cung cấp thông tin, giới thiệu và quản lý các dịch vụ hỗ trợ người chơi game Delta Force.
+## 🎯 2. Mục tiêu dự án
 
-Website sử dụng giao diện tùy chỉnh và các chức năng riêng nhằm mang đến trải nghiệm thuận tiện trên máy tính và điện thoại.
-
-## 🎯 2. Mục tiêu
-
-- Xây dựng website có giao diện hiện đại theo phong cách game chiến thuật.
-- Giới thiệu các dịch vụ hỗ trợ người chơi.
-- Quản lý dịch vụ và thông tin khách hàng.
-- Tối ưu trải nghiệm trên nhiều thiết bị.
-- Tìm hiểu và ứng dụng WordPress, PHP và GitHub.
+- Xây dựng website dịch vụ dành cho cộng đồng Delta Force.
+- Tạo giao diện thân thiện, dễ sử dụng.
+- Hỗ trợ quản lý dịch vụ và đơn hàng.
+- Giúp người chơi dễ dàng tìm kiếm thông tin và dịch vụ.
+- Thực hành xây dựng và triển khai website WordPress.
 
 ## ⚙️ 3. Chức năng chính
 
-| Chức năng | Mô tả |
-|---|---|
-| Dịch vụ hộ tống | Giới thiệu dịch vụ hỗ trợ người chơi |
-| Safe Box 3×3 | Giới thiệu dịch vụ Safe Box |
-| Mua đồ | Hiển thị các sản phẩm trong game |
-| Nạp game | Giới thiệu dịch vụ nạp game |
-| Hỗ trợ khách hàng | Tiếp nhận yêu cầu hỗ trợ |
-| Quản lý bản tin | Quản lý và đăng tải tin tức game |
-| Quản lý tài khoản | Hỗ trợ quản lý tài khoản người dùng |
+Các chức năng được xây dựng theo phạm vi triển khai của dự án:
+
+- Trang chủ giới thiệu website.
+- Danh sách dịch vụ hỗ trợ người chơi.
+- Quản lý dịch vụ và thông tin sản phẩm.
+- Trang bản tin về trò chơi.
+- Hệ thống tài khoản và phân quyền.
+- Khu vực quản lý dành cho quản trị viên.
+- Hỗ trợ khách hàng.
 
 ## 🛠️ 4. Công nghệ sử dụng
 
-- **WordPress:** Nền tảng xây dựng và quản trị website.
-- **PHP:** Xử lý chức năng phía máy chủ.
-- **HTML:** Xây dựng cấu trúc trang web.
-- **CSS:** Thiết kế giao diện.
-- **JavaScript:** Xử lý tương tác.
-- **MySQL/MariaDB:** Lưu trữ dữ liệu.
-- **Git & GitHub:** Quản lý và lưu trữ mã nguồn.
-
-## 🧩 5. Thành phần tùy chỉnh
-
-| Thành phần | Chức năng |
+| Công nghệ | Mục đích |
 |---|---|
-| Delta Force Theme | Giao diện tùy chỉnh cho website |
-| Delta Force Core | Plugin xử lý các chức năng riêng |
+| WordPress | Nền tảng website |
+| PHP | Xây dựng Theme và Plugin |
+| HTML | Xây dựng cấu trúc trang |
+| CSS | Thiết kế giao diện |
+| JavaScript | Xử lý tương tác |
+| MySQL | Lưu trữ dữ liệu |
 
-## 📱 6. Giao diện website
+## 🧩 5. Theme và Plugin tự phát triển
+
+### Delta Force Theme
+
+Đường dẫn: `theme/delta-force-theme/`
+
+Theme được tùy chỉnh để xây dựng giao diện website Delta Force TAC-COM.
+
+### Delta Force Core
+
+Đường dẫn: `plugin/delta-force-core/`
+
+Plugin được phát triển để bổ sung các chức năng riêng cho website.
+
+## 🖥️ 6. Hình ảnh giao diện
 
 ### Trang chủ
 ![Trang chủ](assets/121.jpg)
 
 ### Danh sách dịch vụ
-![Dịch vụ](assets/122.jpg)
+![Danh sách dịch vụ](assets/122.jpg)
 
 ### Trang bản tin
-![Bản tin](assets/123.jpg)
+![Trang bản tin](assets/123.jpg)
 
 ### Trang quản lý
-![Quản lý](assets/124.jpg)
+![Trang quản lý](assets/124.jpg)
 
+## 📂 7. Cấu trúc repository
 
-## 🔐 7. Bảo mật
-
-- Không đưa mật khẩu, API Key hoặc thông tin nhạy cảm lên GitHub.
-- Sử dụng file `.gitignore` để loại trừ các tệp không cần thiết.
-- Cập nhật WordPress và các thành phần mở rộng.
-- Thực hiện sao lưu dữ liệu website định kỳ.
-
-## 🚀 8. Cài đặt dự án
-
-Yêu cầu môi trường:
-
-- WordPress 6.4 trở lên.
-- PHP 8.2 trở lên.
-- MySQL hoặc MariaDB tương thích với WordPress.
-- Máy chủ hỗ trợ chạy WordPress.
-
-Các bước cài đặt:
-
-1. Cài đặt WordPress trên máy chủ hoặc môi trường localhost.
-2. Cài đặt và kích hoạt Delta Force Theme.
-3. Cài đặt và kích hoạt Delta Force Core.
-4. Cấu hình cơ sở dữ liệu và các thiết lập cần thiết.
-5. Kiểm tra giao diện và chức năng website.
-
+```text
 delta-force-tac-com/
 ├── assets/
 │   ├── 121.jpg
@@ -107,28 +94,60 @@ delta-force-tac-com/
 │       ├── images/
 │       ├── js/
 │       ├── functions.php
-│       └── style.css
+│       ├── style.css
+│       └── ...
 ├── .gitignore
 ├── CREDITS.md
 ├── LICENSE
 └── README.md
+```
 
-## 👨‍💻 10. Thông tin thực hiện
+## 🚀 8. Yêu cầu cài đặt
 
-- **Người thực hiện:** Ngô Đình Văn
+- WordPress 6.4 trở lên.
+- PHP 8.2 trở lên.
+- MySQL hoặc MariaDB.
+- Máy chủ hỗ trợ WordPress.
+
+## 📥 9. Hướng dẫn cài đặt
+
+1. Tải mã nguồn từ repository GitHub.
+2. Cài đặt WordPress trên máy chủ.
+3. Đưa thư mục `delta-force-theme` vào `wp-content/themes/`.
+4. Đưa thư mục `delta-force-core` vào `wp-content/plugins/`.
+5. Đăng nhập trang quản trị WordPress.
+6. Kích hoạt Theme Delta Force.
+7. Kích hoạt Plugin Delta Force Core.
+8. Kiểm tra giao diện và chức năng website.
+
+## 🔐 10. Bảo mật
+
+- Không công khai mật khẩu hoặc thông tin đăng nhập.
+- Không đưa file `wp-config.php` lên GitHub.
+- Không công khai khóa API và thông tin nhạy cảm.
+- Sử dụng HTTPS cho website.
+- Thực hiện sao lưu dữ liệu định kỳ.
+
+## 📄 11. Giấy phép và ghi nguồn
+
+- `LICENSE`: Thông tin bản quyền dự án.
+- `CREDITS.md`: Ghi nguồn công nghệ, hình ảnh và tài nguyên sử dụng.
+- `.gitignore`: Loại trừ các file không cần thiết và thông tin riêng tư.
+
+## 👨‍💻 12. Thông tin người thực hiện
+
+- **Họ và tên:** Ngô Đình Văn
 - **Lớp:** 26CT112
 - **Dự án:** Delta Force TAC-COM
-- **Nền tảng lưu trữ mã nguồn:** GitHub
+- **Nền tảng:** WordPress
 
-## 📄 11. Bản quyền
+## 🔗 13. Liên kết
 
-Mã nguồn dự án được bảo lưu mọi quyền theo file `LICENSE`.
-
-Các tài nguyên của bên thứ ba vẫn thuộc quyền sở hữu của chủ sở hữu tương ứng. Vui lòng tham khảo file `CREDITS.md` để biết thông tin ghi nguồn.
+- Website: https://ngodinhvan.id.vn
+- GitHub: https://github.com/black-max123/delta-force-tac-com
 
 ---
 
-<p align="center">
-  <strong>Delta Force TAC-COM</strong><br>
-  Independent community service website for Delta Force.
-</p>
+**Delta Force TAC-COM – Website dịch vụ hỗ trợ cộng đồng người chơi Delta Force.**
+
+*Dự án độc lập do người thực hiện xây dựng, không thuộc quyền sở hữu hoặc liên kết chính thức với nhà phát hành Delta Force.*
