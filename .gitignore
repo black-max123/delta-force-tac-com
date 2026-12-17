@@ -1,0 +1,24 @@
+
+# WordPress - bảo mật
+wp-config.php
+.env
+.env.*
+!.env.example
+
+# Log
+*.log
+debug.log
+
+# Thư mục không cần đưa lên GitHub
+node_modules/
+vendor/
+.cache/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# File sao lưu
+*.zip
+*.sql
+*.bak
