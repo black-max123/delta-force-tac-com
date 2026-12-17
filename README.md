@@ -54,16 +54,16 @@ Website sử dụng giao diện tùy chỉnh và các chức năng riêng nhằm
 ## 📱 6. Giao diện website
 
 ### Trang chủ
-![Trang chủ](assets/121.png)
+![Trang chủ](assets/121.jpg)
 
 ### Danh sách dịch vụ
-![Dịch vụ](assets/122.png)
+![Dịch vụ](assets/122.jpg)
 
 ### Trang bản tin
-![Bản tin](assets/n123.png)
+![Bản tin](assets/123.jpg)
 
 ### Trang quản lý
-![Quản lý](assets/124.png)
+![Quản lý](assets/124.jpg)
 
 
 ## 🔐 7. Bảo mật
