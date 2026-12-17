@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Delta Force TAC-COM Logo">
+  <defs>
+    <linearGradient id="dfShieldBg" x1="16" y1="10" x2="104" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2029"/>
+      <stop offset="55%" stop-color="#0E1218"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="dfNeonRim" x1="14" y1="8" x2="106" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B8FF4D"/>
+      <stop offset="50%" stop-color="#9EE939"/>
+      <stop offset="100%" stop-color="#65A30D"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Tactical Shield (Transparent exterior) -->
+  <path d="M60 6L104 20V58C104 86 85 104 60 114C35 104 16 86 16 58V20L60 6Z" fill="url(#dfShieldBg)" stroke="url(#dfNeonRim)" stroke-width="4" stroke-linejoin="miter"/>
+  <!-- Inner Carbon Bevel Frame -->
+  <path d="M60 14L96 25.5V57.5C96 80.5 80.5 96 60 105C39.5 96 24 80.5 24 57.5V25.5L60 14Z" fill="#0B0E14" stroke="#84CC16" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Tactical Top Accent Chevron -->
+  <path d="M46 25L60 19L74 25" stroke="#9EE939" stroke-width="2.5" stroke-linecap="square"/>
+  <!-- Sharp Geometric DF Monogram -->
+  <!-- Letter D -->
+  <path d="M32 40H48C56 40 61 45 61 54V66C61 75 56 80 48 80H32V40ZM40 48V72H47C51 72 53 69.5 53 65V55C53 50.5 51 48 47 48H40Z" fill="#E8F0FE"/>
+  <!-- Letter F (Neon Accent) -->
+  <path d="M66 40H91V48H74V56H88V64H74V80H66V40Z" fill="url(#dfNeonRim)"/>
+  <!-- Tactical Crosshair Notch Bottom -->
+  <path d="M48 91L60 97L72 91" stroke="#9EE939" stroke-width="2.5" stroke-linecap="square"/>
+</svg>

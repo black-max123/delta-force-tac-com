@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="DELTA FORCE">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090c12"/>
+      <stop offset="55%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0b1018"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="34%" r="52%">
+      <stop offset="0%" stop-color="#9ee939" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#22d3ee" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090c12" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <!-- Tactical HUD Frame -->
+  <path d="M36 74 V36 H74 M1126 36 H1164 V74 M36 556 V594 H74 M1126 594 H1164 V556" fill="none" stroke="#9ee939" stroke-width="3"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <!-- Right Motif -->
+  <g transform="translate(720, 95)">
+    <circle cx="200" cy="210" r="165" fill="none" stroke="#9ee939" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="10 8"/>
+        <circle cx="200" cy="210" r="118" fill="none" stroke="#9ee939" stroke-opacity="0.45" stroke-width="2"/>
+        <polygon points="200,82 308,274 92,274" fill="#9ee939" fill-opacity="0.12" stroke="#9ee939" stroke-width="4"/>
+        <polygon points="200,132 264,248 136,248" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+        <line x1="200" y1="30" x2="200" y2="390" stroke="#9ee939" stroke-opacity="0.25"/>
+        <line x1="20" y1="210" x2="380" y2="210" stroke="#9ee939" stroke-opacity="0.25"/>
+  </g>
+  <!-- Left Editorial Content -->
+  <rect x="84" y="108" width="248" height="34" fill="#9ee939" fill-opacity="0.14" stroke="#9ee939" stroke-width="1.5"/>
+  <text x="102" y="130" fill="#9ee939" font-family="monospace, sans-serif" font-size="15" font-weight="700" letter-spacing="2">TONG QUAN GAME</text>
+  <line x1="84" y1="166" x2="180" y2="166" stroke="#9ee939" stroke-width="3"/>
+  <text x="84" y="256" fill="#f1f5f9" font-family="sans-serif" font-size="54" font-weight="800">DELTA FORCE</text>
+  <text x="84" y="316" fill="#94a3b8" font-family="sans-serif" font-size="25" font-weight="500">FPS Chien Thuat · Operations &amp; Warfare</text>
+  <!-- Bottom Telemetry Bar -->
+  <rect x="84" y="478" width="540" height="58" fill="#0d121a" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="84" y="478" width="6" height="58" fill="#9ee939"/>
+  <text x="108" y="504" fill="#9ee939" font-family="monospace, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">DELTA FORCE TAC-COM // BAN TIN CHIEN THUAT</text>
+  <text x="108" y="524" fill="#cbd5e1" font-family="monospace, sans-serif" font-size="13">THONG TIN CHINH THUC · HUONG DAN OPERATIONS &amp; WARFARE</text>
+</svg>
